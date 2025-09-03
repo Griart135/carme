@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name" translatable="false">Carlink</string>
+    <string name="brand">Brand Name</string>
+    <string name="name">Product Name</string>
+    <string name="price">0.00 AMD</string>
+    <string name="title">Carlink</string>
+    <string name="search">Search</string>
+    <string name="bottom_nav_menu_home">Home</string>
+    <string name="bottom_nav_menu_categories">Categories</string>
+    <string name="bottom_nav_menu_cart">Cart</string>
+    <string name="bottom_nav_menu_profile">Profile</string>
+    <string name="b1">Chanel</string>
+    <string name="b2">Christian Dior</string>
+    <string name="b3">Emporio Armani</string>
+    <string name="b4">Valentino</string>
+    <string name="b5">Jean Paul Gaultier</string>
+    <string name="b6">Montblanc</string>
+    <string name="b7">Azzaro</string>
+    <string name="b8">Versace</string>
+    <string name="b9">Dolce and Gabanna</string>
+    <string name="a1">Make</string>
+    <string name="a2">Model</string>
+    <string name="a3">Year</string>
+    <string name="a4">Odometr</string>
+    <string name="a5">Price</string>
+    <string name="a6">Currency</string>
+    <string name="a7">Engine type</string>
+    <string name="a8">Engine displacement</string>
+    <string name="a9">Power</string>
+    <string name="a10">Torque</string>
+    <string name="a11">Cylinders</string>
+    <string name="a12">Consumption</string>
+    <string name="a13">0-100 km/h</string>
+    <string name="a14">Top speed</string>
+    <string name="a15">Transmission type</string>
+    <string name="a16">Gears number</string>
+    <string name="a17">Drivetrain</string>
+    <string name="a18">Body type</string>
+    <string name="a19">Weight</string>
+    <string name="a20">Color</string>
+    <string name="a21">Interior color</string>
+    <string name="a22">Consumption</string>
+    <string name="a23">Comfort</string>
+    <string name="a24">Electro</string>
+    <string name="a25">Country of purchase</string>
+    <string name="a26">Country of delievery</string>
+    <string name="a27">Rear View Camera</string>
+    <string name="a28">d</string>
+    <string name="a29">Dolce and Gabanna</string>
+    <string name="a30">Dolce and Gabanna</string>
+
+    <string-array name="makes_array">
+        <item>Audi</item>
+        <item>Bentley</item>
+        <item>BMW</item>
+        <item>Cadillac</item>
+        <item>Datsun</item>
+        <item>Fiat</item>
+        <item>Honda</item>
+        <item>Hyundai</item>
+        <item>Iran Khodro</item>
+        <item>Jeep</item>
+        <item>Kia</item>
+        <item>Lambroghini</item>
+        <item>Mazda</item>
+        <item>Mercedes-Benz</item>
+        <item>Mitsubishi</item>
+        <item>Nissan</item>
+        <item>Opel</item>
+        <item>Peugeot</item>
+        <item>Toyota</item>
+        <item>Volkswagen</item>
+    </string-array>
+
+    <string-array name="transmission_array">
+        <item>Automatic</item>
+        <item>Manual</item>
+        <item>Semi-Automatic</item>
+    </string-array>
+
+    <string-array name="fuel_array">
+        <item>Gasoline</item>
+        <item>Diesel</item>
+        <item>Electric</item>
+        <item>Hybrid</item>
+    </string-array>
+
+    <string-array name="currency_array">
+        <item>USD</item>
+    </string-array>
+
+    <string-array name="drivetrain_array">
+        <item>6</item>
+    </string-array>
+
+    <string-array name="body_type_array">
+        <item>sedan</item>
+    </string-array>
+</resources>

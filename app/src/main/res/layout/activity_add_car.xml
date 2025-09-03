@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Car Details"
+            android:textColor="#00BCD4"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/brandEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a1"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <EditText
+            android:id = "@+id/modelEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a2"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <EditText
+            android:id = "@+id/yearEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a3"
+            android:inputType="number"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Specifications"
+            android:textColor="#00BCD4"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <Spinner
+            android:id = "@+id/transmissionSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:entries="@array/transmission_array"
+            android:backgroundTint="#00BCD4" />
+
+        <Spinner
+            android:id = "@+id/fuelSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:entries="@array/fuel_array"
+            android:backgroundTint="#00BCD4" />
+
+        <EditText
+            android:id = "@+id/mileageEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a4"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <EditText
+            android:id = "@+id/priceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a5"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Contact and Description"
+            android:textColor="#00BCD4"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id = "@+id/engineSizeEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a6"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <EditText
+            android:id = "@+id/descriptionEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a7"
+            android:inputType="phone"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <EditText
+            android:id = "@+id/phoneEditText"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:hint="@string/a8"
+            android:inputType="textEmailAddress"
+            android:backgroundTint="#00BCD4"
+            android:textColorHint="#aaaaaa"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Features"
+            android:textColor="#00BCD4"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <CheckBox
+            android:id = "@+id/feature1CheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/a9"
+            android:textColor="#ffffff" />
+
+        <CheckBox
+            android:id = "@+id/feature2CheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/a10"
+            android:textColor="#ffffff" />
+
+        <CheckBox
+            android:id = "@+id/feature3CheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/a11"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/uploadImagesButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Upload Images"
+            android:backgroundTint="#FF5722"
+            android:textColor="#ffffff"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚀 Publish"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#ffffff" />
+
+    </LinearLayout>
+</ScrollView>
